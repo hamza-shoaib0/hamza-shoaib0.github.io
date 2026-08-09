@@ -8,13 +8,13 @@ const projects = [
     category: "logo",
     title: "Cedar & Co. Logo",
     description: "A minimal wordmark logo for a boutique furniture brand.",
-    images: ["images/logo1.png", "images/cedar-logo-2.jpg"]
+    images: ["images/Baby stroll.png", "images/Baby shop mockup.png"]
   },
   {
     category: "branding",
     title: "Willow Studio Branding",
     description: "Full brand identity including logo, color system, and stationery.",
-    images: ["images/logo1.png", "images/logo1.png", "images/willow-brand-3.jpg"]
+    images: ["images/NOVA logo.png", "images/NOVA Coffee Shop Branding Mockup.png"]
   },
   {
     category: "banner",
@@ -151,7 +151,7 @@ function openLightbox(project) {
 
 function renderImage() {
   const image = currentProject.images[currentImageIndex];
-  modalThumb.style.backgroundImage = "url('" + image + "')";
+  modalThumb.src = image;
 
   const hasMultiple = currentProject.images.length > 1;
   modalPrev.classList.toggle("hidden", !hasMultiple);
