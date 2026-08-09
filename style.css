@@ -634,19 +634,27 @@ h1, h2, h3 {
 
 /* full-size mode: near-fullscreen, image shown uncropped */
 .modal.fullsize .modal-content {
+  width: fit-content;
   max-width: 96vw;
-  width: 96vw;
-  height: 92vh;
+  height: fit-content;
+  max-height: 96vh;
   display: flex;
   flex-direction: column;
 }
 
+.modal.fullsize .modal-viewer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
 .modal.fullsize .modal-thumb {
-  flex: 1;
+  width: auto;
   height: auto;
-  background-size: contain;
-  background-color: #000;
-  background-repeat: no-repeat;
+  max-width: 90vw;
+  max-height: 70vh;
+  object-fit: contain;
+  background-color: transparent;
 }
 
 .modal-toolbar {
@@ -694,15 +702,11 @@ h1, h2, h3 {
   height: 260px;
   border-radius: 10px;
   margin-bottom: 4px;
-  background-size: cover;
-  background-position: center;
+  object-fit: cover;
   background-color: #2e1a4d;
   cursor: zoom-in;
   transition: opacity 0.2s ease;
-}
-
-.modal.fullsize .modal-thumb {
-  cursor: zoom-out;
+  display: block;
 }
 
 .nav-btn {
